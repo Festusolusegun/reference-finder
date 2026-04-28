@@ -1,0 +1,40 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  font-size: 0.8375rem;
+  margin-top: 0.75rem;
+  border: 1px solid transparent;
+}
+
+.info {
+  background: var(--amber-glow);
+  border-color: rgba(212,148,58,0.15);
+  color: var(--amber);
+}
+
+.error {
+  background: var(--danger-dim);
+  border-color: rgba(224,92,92,0.2);
+  color: var(--danger);
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+.icon {
+  font-size: 0.875rem;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
